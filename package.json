@@ -16,15 +16,15 @@
     "@modelcontextprotocol/sdk": "^1.30.0",
     "dotenv": "^18.0.4",
     "imapflow": "^1.7.8",
-    "mailparser": "^3.9.28",
+    "mailparser": "^3.15.2",
     "nodemailer": "^10.0.12",
     "zod": "^4.6.5"
   },
   "devDependencies": {
     "@types/mailparser": "^3.4.6",
-    "@types/node": "^26.6.3",
+    "@types/node": "^26.6.11",
     "@types/nodemailer": "^8.0.2",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.2"
+    "vitest": "^5.1.2"
   }
 }
